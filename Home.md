@@ -16,5 +16,5 @@ Studenti navrhnou vyvinou aplikaci pro správu údajů o domácí videotéce na 
 ### Developers
 * Denis Hambalek([mechno14](https://github.com/mechno14)) - Lead, Wiki, Backend
 * Natália Bebjaková - Frontend
-* Simona Bennárová - Backend, XML, XSLT
+* Simona Bennárová([bennySim](https://github.com/bennySim)) - Backend, XML, XSLT
 * Radoslav Čerhák([cuadradek](https://github.com/cuadradek)) - Backend
