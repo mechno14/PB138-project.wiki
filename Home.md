@@ -18,3 +18,6 @@ Studenti vytvoří desktopovou aplikaci v jazyce Java pro správu domácí video
 * Natália Bebjaková([NataliaBeb](https://github.com/NataliaBeb)) - Frontend
 * Simona Bennárová([bennySim](https://github.com/bennySim)) - Backend, XML, XSLT
 * Radoslav Čerhák([cuadradek](https://github.com/cuadradek)) - Backend
+
+### Návrh aplikácie
+[na github pages](https://mechno14.github.io/PB138-project/)
