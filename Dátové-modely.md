@@ -13,8 +13,20 @@ Getteri a setteri pre jednotlivé atribúty a metódy pre pridanie(`addMedium`) 
 Enum reprezentujúci jednotlivé žánre. Napríklad "Akčný", "Animovaný"...
 
 ### Medium
-//TODO
+Trieda popisujúca jednotlivé médiá vo videotéke.</br>
+**Atribúty**
+* `Long id` - unikátna číselná identifikácia daného média.
+* `String name` - názov média.
+* `MediumType mediumType` - na akom médiu(DVD, VHS...) je uchovávaný daný film/iné médium.
+* `int length` - trvanie.
+* `Category category` - do akej kategórie dané médium patrí.
+* `Set<String> actors` - mená hercov.
+* `Set<Genres> genres` - do akých žánrov médium patrí.
+* `Year releaseYear` - rok vydania.
+</br>
+**Metódy**
+Getteri a setteri na jednotlivé atribúty.
 
 ### MediumType
-//TODO
+Enum popisujúci úložné médium - DVD, VHS alebo USB.
 
