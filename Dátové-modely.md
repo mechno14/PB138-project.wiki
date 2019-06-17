@@ -6,6 +6,7 @@ Trieda Category popisuje jednotlivé žánry filmov. Ku každému žánru patrí
 * `String name` - názov kategórie
 * `Set<Medium> media` - množina médií patriacich do kategórie
 </br>
+
 **Metódy**
 Getteri a setteri pre jednotlivé atribúty a metódy pre pridanie(`addMedium`) a odstránenie(`removeMedium`) média.
 
@@ -14,6 +15,7 @@ Enum reprezentujúci jednotlivé žánre. Napríklad "Akčný", "Animovaný"...
 
 ### Medium
 Trieda popisujúca jednotlivé médiá vo videotéke.</br>
+
 **Atribúty**
 * `Long id` - unikátna číselná identifikácia daného média.
 * `String name` - názov média.
@@ -24,6 +26,7 @@ Trieda popisujúca jednotlivé médiá vo videotéke.</br>
 * `Set<Genres> genres` - do akých žánrov médium patrí.
 * `Year releaseYear` - rok vydania.
 </br>
+
 **Metódy**
 Getteri a setteri na jednotlivé atribúty.
 
