@@ -9,6 +9,7 @@ Trieda Category popisuje jednotlivé žánry filmov. Ku každému žánru patrí
 
 **Metódy:**
 </br>
+
 Getteri a setteri pre jednotlivé atribúty a metódy pre pridanie(`addMedium`) a odstránenie(`removeMedium`) média.
 
 ### Genre
@@ -30,6 +31,7 @@ Trieda popisujúca jednotlivé médiá vo videotéke.</br>
 
 **Metódy:**
 </br>
+
 Getteri a setteri na jednotlivé atribúty.
 
 ### MediumType
