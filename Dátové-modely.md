@@ -4,7 +4,6 @@ Trieda Category popisuje jednotlivé žánry filmov. Ku každému žánru patrí
 
 **Atribúty:**
 * `String name` - názov kategórie
-* `Set<Medium> media` - množina médií patriacich do kategórie
 </br>
 
 **Metódy:**
