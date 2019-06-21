@@ -4,4 +4,4 @@ Pre používanie je potrebné nainštalovať [eXist-db](http://exist-db.org/exis
 * user "admin"
 * password "admin"
 * port 8080
-* importovať 'database.xml' do /db/
+* importovať 'database.xml' z koreňového adresára do /db/
