@@ -1,4 +1,5 @@
 ## Návrh
+### UseCase Diagram
 ![](https://github.com/mechno14/PB138-project/blob/master/images/useCase.png)
 ## Dátové modely
 ### Category
@@ -36,5 +37,11 @@ Trieda popisujúca jednotlivé médiá vo videotéke.</br>
 Getteri a setteri na jednotlivé atribúty.
 
 ### MediumType
-Enum popisujúci úložné médium - DVD, VHS alebo USB.
+Enum popisujúci úložné médium
+</br>
+
+**Hodnoty:**
+* `DVD`
+* `VHS`
+* `USB`
 
