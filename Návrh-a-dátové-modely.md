@@ -1,3 +1,5 @@
+## Návrh
+![](https://github.com/mechno14/PB138-project/blob/master/images/useCase.png)
 ## Dátové modely
 ### Category
 Trieda Category popisuje jednotlivé žánry filmov. Ku každému žánru patrí množina filmov. </br>
