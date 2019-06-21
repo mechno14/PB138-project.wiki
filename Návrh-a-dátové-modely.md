@@ -1,6 +1,10 @@
 ## Návrh
 ### UseCase Diagram
 ![](https://github.com/mechno14/PB138-project/blob/master/images/useCase.png)
+
+Pre tento projekt bola použitá databáza [eXist database](http://exist-db.org), ktorú je prepojená s backendom napísanom v jazyku Java. Pre jednotlivé položky v databázy sú vytvorené triedy popísané nižšie v sekcii Dátové modely.
+Na tvorbu grafického rozhrania bola použitá knižnica Swing.
+
 ## Dátové modely
 ### Category
 Trieda Category popisuje jednotlivé žánry filmov. Ku každému žánru patrí množina filmov. </br>
