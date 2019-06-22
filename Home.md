@@ -16,5 +16,5 @@ Studenti vytvoří desktopovou aplikaci v jazyce Java pro správu domácí video
 ### Developers
 * Denis Hambalek([mechno14](https://github.com/mechno14)) - Lead, Wiki, Backend
 * Natália Bebjaková([NataliaBeb](https://github.com/NataliaBeb)) - Frontend
-* Simona Bennárová([bennySim](https://github.com/bennySim)) - Backend, XML, XSLT
+* Simona Bennárová([bennySim](https://github.com/bennySim)) - Backend, XML
 * Radoslav Čerhák([cuadradek](https://github.com/cuadradek)) - Backend
