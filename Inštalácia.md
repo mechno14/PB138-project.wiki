@@ -1,5 +1,6 @@
 ## Požiadavky
-Java 9 a novšia.
+Java 9 a novšia. </br>
+
 Pre používanie je potrebné nainštalovať [eXist-db](http://exist-db.org/exist/apps/homepage/index.html).
 * user "admin"
 * password "admin"
