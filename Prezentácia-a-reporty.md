@@ -1,6 +1,6 @@
 ## Prezentácia
 
-[Prezentácia]()
+[Prezentácia](https://docs.google.com/presentation/d/1RrgRFq_lrPUyr1uZ8VwjimOA66e3cHUzobexm4QGij8/edit?usp=sharing)
 
 ## Reporty
 *   [Simona Bennárová](https://github.com/mechno14/PB138-project/blob/master/reports/report-bennarova.xml)
