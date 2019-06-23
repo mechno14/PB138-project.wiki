@@ -4,6 +4,6 @@
 
 ## Reporty
 *   [Simona Bennárová](https://github.com/mechno14/PB138-project/blob/master/reports/report-bennarova.xml)
-*   [Natália Bebjaková]()
+*   [Natália Bebjaková](https://github.com/mechno14/PB138-project/blob/master/reports/report-bebjakova.xml)
 *   [Radoslav Čerhák](https://github.com/mechno14/PB138-project/blob/master/reports/report-cerhak.xml)
 *   [Denis Hambalek]()
