@@ -11,6 +11,7 @@ Aplikácia pozostáva z hlavného okna, na ktorom sa nachádzajú tlačidlá zah
 * Vyhľadanie média - užívateľ môže vyhľadať médium na základe jeho názvu, hľadané médium sa zobrazí v tabuľke
 * Pridať kategóriu - umožňuje pridať novú kategóriu zadaním jej názvu
 * Pridať médium - užívateľ môže pridať do databázy nové médium. Špecifické parametre zadáva do dialogového okna
+
 ![](https://user-images.githubusercontent.com/49996867/59980360-22824680-95f5-11e9-8f0e-43ffb285b4dc.png)
 * Importovať dáta z ODF súboru 
 * Exportovať dáta do ODF súboru
